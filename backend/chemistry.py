@@ -1,7 +1,7 @@
 from rdkit import Chem
 from rdkit.Chem import AllChem, rdMolDescriptors
 
-from .schemas import AtomSchema, BondSchema, StructureResponse
+from schemas import AtomSchema, BondSchema, StructureResponse
 
 
 def smiles_to_3d(smiles: str, name: str) -> StructureResponse:

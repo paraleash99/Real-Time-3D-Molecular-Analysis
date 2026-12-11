@@ -2,13 +2,13 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from .chemistry import smiles_to_3d
-from .pubchem import (
+from chemistry import smiles_to_3d
+from pubchem import (
     PubChemNoStructure,
     PubChemUnavailable,
     resolve_pubchem_name,
 )
-from .schemas import StructureResponse
+from schemas import StructureResponse
 
 
 app = FastAPI(title="Molecular 3D API")
